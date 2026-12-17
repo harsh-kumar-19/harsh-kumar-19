@@ -80,7 +80,7 @@ Hi! I'm **Harsh Kumar**, a BCA student passionate about frontend development and
 <div align="center">
 
 <a href="https://github.com/harsh-kumar-19">
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harsh-kumar-19&show_icons=true&include_all_commits=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5&card_width=450" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=harsh-kumar-19&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5&card_width=450&v=2" alt="GitHub Statistics"/>
 </a>
 <a href="https://github.com/harsh-kumar-19">
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harsh-kumar-19&layout=compact&theme=tokyonight&hide_border=true&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&card_width=450&langs_count=8" alt="Most Used Languages"/>
