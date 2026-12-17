@@ -87,7 +87,7 @@ Hi! I'm **Harsh Kumar**, a BCA student passionate about frontend development and
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=harsh-kumar-19&theme=tokyonight&hide_border=true&background=1A1B27&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7AA2F7&sideLabels=C0CAF5&currStreakNum=C0CAF5&sideNums=C0CAF5&dates=9AA5CE" alt="GitHub Contribution Streak"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=harsh-kumar-19&theme=tokyonight&hide_border=true&background=1A1B27&ring=7AA2F7&fire=BB9AF7&currStreakLabel=7AA2F7&sideLabels=C0CAF5&currStreakNum=C0CAF5&sideNums=C0CAF5&dates=9AA5CE&v=2" alt="GitHub Contribution Streak"/>
 
 </div>
 
